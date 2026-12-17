@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ExperienceBadge } from "./ExperienceBadge";
 import { NavAvatar } from "./NavAvatar";
 import { SocialLinks } from "./SocialLinks";
 import { ThemeToggle } from "./ThemeToggle";
@@ -11,6 +12,7 @@ export function StickyNav() {
         <NavAvatar />
       </div>
       <div className={styles.links}>
+        <ExperienceBadge />
         <Link href="#showcase" className={styles.link} data-track-id="nav-showcase">
           Showcase
         </Link>
