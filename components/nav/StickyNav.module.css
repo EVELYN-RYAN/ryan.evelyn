@@ -44,6 +44,18 @@
   text-decoration: none;
 }
 
+.experience {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  color: var(--accent-green);
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--border);
+  cursor: default;
+}
+
 .footerLinks {
   display: flex;
   flex-direction: column;
@@ -75,8 +87,16 @@
     gap: var(--space-4);
   }
 
-  .link {
+  .link,
+  .experience {
     writing-mode: horizontal-tb;
     transform: none;
+  }
+
+  .experience {
+    padding-bottom: 0;
+    padding-right: var(--space-4);
+    border-bottom: none;
+    border-right: 1px solid var(--border);
   }
 }
